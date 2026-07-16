@@ -1,0 +1,501 @@
+Student_ID,Student_Name,Subject,Marks,Attendance_Percentage,Semester,Department,Result
+1,Student_1,Chemistry,81,57,1,Civil,Pass
+2,Student_2,Cyber Security,28,58,6,Information Technology,Fail
+3,Student_3,Math,94,84,1,BCA,Pass
+4,Student_4,Operating Systems,3,55,2,Mechanical,Fail
+5,Student_5,Cloud Computing,77,51,5,Mechanical,Pass
+6,Student_6,Chemistry,83,94,5,BCA,Pass
+7,Student_7,Data Structures,57,87,3,Computer Science,Pass
+8,Student_8,Python,20,94,4,Electrical,Fail
+9,Student_9,Physics,19,63,3,Information Technology,Fail
+10,Student_10,AI,48,56,3,Electrical,Pass
+11,Student_11,Operating Systems,33,52,6,BSc Computer Science,Fail
+12,Student_12,Web Development,15,74,1,Civil,Fail
+13,Student_13,Cloud Computing,80,89,3,Mechanical,Pass
+14,Student_14,Data Structures,8,52,6,Mechanical,Fail
+15,Student_15,DBMS,37,55,2,Information Technology,Pass
+16,Student_16,Statistics,35,79,6,Electrical,Pass
+17,Student_17,Cloud Computing,47,72,2,Civil,Pass
+18,Student_18,Operating Systems,87,91,1,Electronics,Pass
+19,Student_19,DBMS,93,65,2,BSc Computer Science,Pass
+20,Student_20,Cyber Security,34,90,6,Mechanical,Fail
+21,Student_21,Web Development,41,99,1,Mechanical,Pass
+22,Student_22,Physics,4,70,4,Civil,Fail
+23,Student_23,Chemistry,27,86,6,Electrical,Fail
+24,Student_24,Statistics,83,81,4,BSc Computer Science,Pass
+25,Student_25,Cloud Computing,33,58,2,Civil,Fail
+26,Student_26,Java,74,77,5,BCA,Pass
+27,Student_27,Physics,28,58,5,BSc Computer Science,Fail
+28,Student_28,Cyber Security,96,53,1,Electronics,Pass
+29,Student_29,AI,20,100,6,BCA,Fail
+30,Student_30,Operating Systems,8,74,4,BSc Computer Science,Fail
+31,Student_31,Cyber Security,32,85,1,Information Technology,Fail
+32,Student_32,Physics,68,98,3,Electrical,Pass
+33,Student_33,Math,37,77,2,BSc Computer Science,Pass
+34,Student_34,Operating Systems,92,96,3,Electronics,Pass
+35,Student_35,Statistics,13,90,3,Mechanical,Fail
+36,Student_36,AI,47,98,2,Computer Science,Pass
+37,Student_37,Java,41,81,1,Information Technology,Pass
+38,Student_38,AI,39,65,1,Mechanical,Pass
+39,Student_39,Web Development,10,55,6,BSc Computer Science,Fail
+40,Student_40,Statistics,8,98,5,Electronics,Fail
+41,Student_41,Python,84,80,5,Electronics,Pass
+42,Student_42,Operating Systems,67,88,4,Mechanical,Pass
+43,Student_43,Cloud Computing,96,96,6,Mechanical,Pass
+44,Student_44,Networking,39,75,6,Electrical,Pass
+45,Student_45,Chemistry,66,78,1,Mechanical,Pass
+46,Student_46,AI,8,71,1,Mechanical,Fail
+47,Student_47,Chemistry,28,50,1,Computer Science,Fail
+48,Student_48,Operating Systems,8,52,3,Information Technology,Fail
+49,Student_49,Chemistry,30,67,6,BSc Computer Science,Fail
+50,Student_50,Chemistry,69,58,6,BSc Computer Science,Pass
+51,Student_51,Physics,100,80,4,Mechanical,Pass
+52,Student_52,DBMS,12,92,4,Electrical,Fail
+53,Student_53,Cyber Security,52,79,6,Computer Science,Pass
+54,Student_54,DBMS,83,91,1,Computer Science,Pass
+55,Student_55,Chemistry,93,71,1,Mechanical,Pass
+56,Student_56,DBMS,24,84,4,Electronics,Fail
+57,Student_57,Web Development,23,67,4,Mechanical,Fail
+58,Student_58,Math,9,78,5,Information Technology,Fail
+59,Student_59,Data Structures,83,84,1,Information Technology,Pass
+60,Student_60,Networking,30,60,4,BSc Computer Science,Fail
+61,Student_61,DBMS,27,75,1,Electronics,Fail
+62,Student_62,Python,0,74,3,BSc Computer Science,Fail
+63,Student_63,Statistics,54,94,6,BSc Computer Science,Pass
+64,Student_64,AI,24,68,2,Computer Science,Fail
+65,Student_65,Math,94,84,1,Electrical,Pass
+66,Student_66,Math,6,87,4,Electronics,Fail
+67,Student_67,AI,65,55,2,Information Technology,Pass
+68,Student_68,Physics,8,93,2,BCA,Fail
+69,Student_69,AI,72,65,5,Computer Science,Pass
+70,Student_70,Python,10,76,6,Electrical,Fail
+71,Student_71,Chemistry,26,92,6,Electrical,Fail
+72,Student_72,Networking,33,75,2,Civil,Fail
+73,Student_73,Networking,40,98,1,Computer Science,Pass
+74,Student_74,Operating Systems,79,86,1,Information Technology,Pass
+75,Student_75,Java,27,82,3,Electronics,Fail
+76,Student_76,Statistics,8,65,3,Civil,Fail
+77,Student_77,AI,56,84,6,Civil,Pass
+78,Student_78,Cyber Security,83,83,1,Civil,Pass
+79,Student_79,Physics,13,58,3,Information Technology,Fail
+80,Student_80,Python,95,85,2,Civil,Pass
+81,Student_81,Chemistry,77,63,6,Electrical,Pass
+82,Student_82,Python,87,90,3,BSc Computer Science,Pass
+83,Student_83,Web Development,6,55,6,BCA,Fail
+84,Student_84,Data Structures,35,52,1,Electrical,Pass
+85,Student_85,Cloud Computing,16,90,3,Electronics,Fail
+86,Student_86,Operating Systems,56,85,6,BCA,Pass
+87,Student_87,Operating Systems,1,57,1,Electronics,Fail
+88,Student_88,DBMS,4,73,5,Electronics,Fail
+89,Student_89,Data Structures,16,52,3,Electrical,Fail
+90,Student_90,Cyber Security,5,72,2,Mechanical,Fail
+91,Student_91,AI,13,72,5,BCA,Fail
+92,Student_92,Data Structures,95,59,2,Electronics,Pass
+93,Student_93,Cloud Computing,22,76,1,Electronics,Fail
+94,Student_94,Python,42,100,4,Mechanical,Pass
+95,Student_95,DBMS,20,100,6,Information Technology,Fail
+96,Student_96,Web Development,4,80,2,Mechanical,Fail
+97,Student_97,Chemistry,58,72,3,Mechanical,Pass
+98,Student_98,Java,3,92,2,BCA,Fail
+99,Student_99,Cyber Security,35,54,3,Electrical,Pass
+100,Student_100,Math,65,75,6,Electrical,Pass
+101,Student_101,Math,14,66,2,Civil,Fail
+102,Student_102,Cloud Computing,13,88,4,Electrical,Fail
+103,Student_103,DBMS,100,70,4,Information Technology,Pass
+104,Student_104,Cloud Computing,73,62,3,Computer Science,Pass
+105,Student_105,Java,55,50,5,Mechanical,Pass
+106,Student_106,AI,55,54,6,Electrical,Pass
+107,Student_107,Operating Systems,40,92,1,Civil,Pass
+108,Student_108,DBMS,39,92,4,Electrical,Pass
+109,Student_109,Chemistry,89,68,5,Electronics,Pass
+110,Student_110,AI,53,92,4,Electronics,Pass
+111,Student_111,Python,72,69,4,Computer Science,Pass
+112,Student_112,Networking,36,63,4,Electrical,Pass
+113,Student_113,Operating Systems,56,78,6,Mechanical,Pass
+114,Student_114,Cyber Security,60,100,6,Electronics,Pass
+115,Student_115,Physics,10,68,5,Electrical,Fail
+116,Student_116,Chemistry,96,65,6,Civil,Pass
+117,Student_117,Chemistry,25,59,1,Computer Science,Fail
+118,Student_118,DBMS,60,89,1,BSc Computer Science,Pass
+119,Student_119,Networking,80,86,2,BCA,Pass
+120,Student_120,Data Structures,51,65,2,Computer Science,Pass
+121,Student_121,Statistics,98,56,4,Mechanical,Pass
+122,Student_122,Operating Systems,89,83,4,Computer Science,Pass
+123,Student_123,Data Structures,31,57,4,Electronics,Fail
+124,Student_124,Data Structures,59,92,5,Electrical,Pass
+125,Student_125,Web Development,56,89,6,BCA,Pass
+126,Student_126,Networking,70,78,2,BSc Computer Science,Pass
+127,Student_127,Data Structures,33,98,2,Civil,Fail
+128,Student_128,Python,99,83,4,Mechanical,Pass
+129,Student_129,Chemistry,56,54,6,Civil,Pass
+130,Student_130,Statistics,34,71,3,Information Technology,Fail
+131,Student_131,Cloud Computing,19,64,4,Electronics,Fail
+132,Student_132,Java,27,54,4,BCA,Fail
+133,Student_133,Chemistry,69,79,4,Computer Science,Pass
+134,Student_134,Web Development,53,74,5,Computer Science,Pass
+135,Student_135,Math,97,86,4,BSc Computer Science,Pass
+136,Student_136,Operating Systems,45,69,4,BCA,Pass
+137,Student_137,Networking,95,97,5,Mechanical,Pass
+138,Student_138,Math,28,67,4,BSc Computer Science,Fail
+139,Student_139,Cloud Computing,49,71,6,BCA,Pass
+140,Student_140,DBMS,21,79,2,Computer Science,Fail
+141,Student_141,Physics,75,86,6,Computer Science,Pass
+142,Student_142,Statistics,82,77,2,BSc Computer Science,Pass
+143,Student_143,Chemistry,6,66,4,Electrical,Fail
+144,Student_144,Python,58,70,3,BCA,Pass
+145,Student_145,Networking,96,76,3,Information Technology,Pass
+146,Student_146,Java,2,97,5,Computer Science,Fail
+147,Student_147,Data Structures,28,91,1,Computer Science,Fail
+148,Student_148,AI,3,65,2,Computer Science,Fail
+149,Student_149,Cyber Security,19,65,2,BSc Computer Science,Fail
+150,Student_150,Cloud Computing,14,86,2,BSc Computer Science,Fail
+151,Student_151,AI,32,99,3,Electronics,Fail
+152,Student_152,Data Structures,77,97,6,Information Technology,Pass
+153,Student_153,Python,20,69,1,Computer Science,Fail
+154,Student_154,Cloud Computing,73,93,4,BCA,Pass
+155,Student_155,Physics,25,54,5,Mechanical,Fail
+156,Student_156,Data Structures,89,99,3,Information Technology,Pass
+157,Student_157,Operating Systems,72,100,1,Electrical,Pass
+158,Student_158,Operating Systems,54,92,3,Information Technology,Pass
+159,Student_159,Web Development,82,71,1,BCA,Pass
+160,Student_160,Cyber Security,62,56,4,Electrical,Pass
+161,Student_161,Statistics,58,95,2,BCA,Pass
+162,Student_162,AI,93,83,6,Civil,Pass
+163,Student_163,DBMS,68,99,4,BSc Computer Science,Pass
+164,Student_164,Web Development,93,87,3,Electrical,Pass
+165,Student_165,Chemistry,31,55,3,BSc Computer Science,Fail
+166,Student_166,Java,96,79,5,BCA,Pass
+167,Student_167,Networking,3,81,3,Electronics,Fail
+168,Student_168,Python,27,72,3,Electrical,Fail
+169,Student_169,Operating Systems,76,94,3,Computer Science,Pass
+170,Student_170,Networking,24,55,2,BCA,Fail
+171,Student_171,Cyber Security,71,98,2,BSc Computer Science,Pass
+172,Student_172,Physics,91,81,4,Computer Science,Pass
+173,Student_173,Python,37,64,4,Mechanical,Pass
+174,Student_174,Operating Systems,84,87,3,BSc Computer Science,Pass
+175,Student_175,Java,67,72,4,Electrical,Pass
+176,Student_176,Python,89,79,3,Civil,Pass
+177,Student_177,Java,29,57,6,Mechanical,Fail
+178,Student_178,Chemistry,15,97,5,Electronics,Fail
+179,Student_179,Cloud Computing,27,97,4,Civil,Fail
+180,Student_180,Physics,75,98,5,Civil,Pass
+181,Student_181,Statistics,24,68,2,Electrical,Fail
+182,Student_182,Python,38,50,6,Electronics,Pass
+183,Student_183,Cloud Computing,5,53,5,Civil,Fail
+184,Student_184,Web Development,16,90,4,Information Technology,Fail
+185,Student_185,Networking,1,86,3,BSc Computer Science,Fail
+186,Student_186,Python,56,71,2,Computer Science,Pass
+187,Student_187,Networking,61,57,1,BCA,Pass
+188,Student_188,Statistics,9,86,6,Computer Science,Fail
+189,Student_189,Chemistry,19,86,3,Information Technology,Fail
+190,Student_190,Data Structures,15,85,4,Mechanical,Fail
+191,Student_191,Python,66,74,4,BSc Computer Science,Pass
+192,Student_192,AI,75,77,3,Computer Science,Pass
+193,Student_193,Python,94,56,2,Mechanical,Pass
+194,Student_194,Statistics,84,55,2,Mechanical,Pass
+195,Student_195,DBMS,70,54,2,Computer Science,Pass
+196,Student_196,Python,57,94,5,BSc Computer Science,Pass
+197,Student_197,Cloud Computing,4,64,3,Civil,Fail
+198,Student_198,Python,58,54,6,Mechanical,Pass
+199,Student_199,DBMS,100,100,6,Mechanical,Pass
+200,Student_200,Python,14,84,2,Electronics,Fail
+201,Student_201,Data Structures,18,54,1,Electronics,Fail
+202,Student_202,Networking,39,88,6,Civil,Pass
+203,Student_203,Cloud Computing,15,79,6,Civil,Fail
+204,Student_204,Networking,51,67,5,BSc Computer Science,Pass
+205,Student_205,Cloud Computing,10,88,1,BCA,Fail
+206,Student_206,Physics,41,88,3,Computer Science,Pass
+207,Student_207,Data Structures,29,93,5,Computer Science,Fail
+208,Student_208,Data Structures,86,67,5,Computer Science,Pass
+209,Student_209,Python,96,61,4,BSc Computer Science,Pass
+210,Student_210,Physics,23,87,4,BSc Computer Science,Fail
+211,Student_211,Java,60,72,4,Electrical,Pass
+212,Student_212,DBMS,85,56,2,Electrical,Pass
+213,Student_213,Web Development,88,81,3,BCA,Pass
+214,Student_214,Physics,97,85,1,BSc Computer Science,Pass
+215,Student_215,Data Structures,40,66,3,Information Technology,Pass
+216,Student_216,DBMS,51,82,1,BSc Computer Science,Pass
+217,Student_217,AI,6,62,5,Electrical,Fail
+218,Student_218,Data Structures,96,81,6,BSc Computer Science,Pass
+219,Student_219,Python,6,63,3,Electronics,Fail
+220,Student_220,Math,56,94,4,Information Technology,Pass
+221,Student_221,Python,80,88,2,Electronics,Pass
+222,Student_222,Physics,70,50,5,BCA,Pass
+223,Student_223,Cyber Security,28,57,4,Information Technology,Fail
+224,Student_224,Operating Systems,19,81,6,Civil,Fail
+225,Student_225,Networking,90,67,4,BSc Computer Science,Pass
+226,Student_226,DBMS,31,79,5,Electronics,Fail
+227,Student_227,Web Development,24,88,5,Electronics,Fail
+228,Student_228,Data Structures,8,67,4,Electrical,Fail
+229,Student_229,Cloud Computing,64,67,1,Civil,Pass
+230,Student_230,Web Development,38,87,5,BSc Computer Science,Pass
+231,Student_231,Java,19,78,5,BSc Computer Science,Fail
+232,Student_232,Networking,42,85,5,BCA,Pass
+233,Student_233,AI,41,62,6,Mechanical,Pass
+234,Student_234,Java,49,64,4,Computer Science,Pass
+235,Student_235,DBMS,95,80,6,BCA,Pass
+236,Student_236,Networking,84,100,6,Electronics,Pass
+237,Student_237,Web Development,4,58,5,Electrical,Fail
+238,Student_238,Math,12,78,1,BSc Computer Science,Fail
+239,Student_239,Physics,92,59,4,Electronics,Pass
+240,Student_240,AI,60,100,3,Electrical,Pass
+241,Student_241,Web Development,88,75,6,Information Technology,Pass
+242,Student_242,Java,42,93,5,BCA,Pass
+243,Student_243,AI,80,95,4,Computer Science,Pass
+244,Student_244,Chemistry,8,65,6,Civil,Fail
+245,Student_245,Data Structures,95,55,4,Information Technology,Pass
+246,Student_246,Statistics,81,95,1,BSc Computer Science,Pass
+247,Student_247,Java,88,69,1,Computer Science,Pass
+248,Student_248,DBMS,7,68,3,Electrical,Fail
+249,Student_249,AI,18,65,5,BCA,Fail
+250,Student_250,Statistics,87,100,2,Electronics,Pass
+251,Student_251,Networking,10,89,4,Mechanical,Fail
+252,Student_252,Cyber Security,74,59,2,BSc Computer Science,Pass
+253,Student_253,Data Structures,32,79,3,Computer Science,Fail
+254,Student_254,Physics,59,68,6,Electronics,Pass
+255,Student_255,Cyber Security,56,72,5,Civil,Pass
+256,Student_256,Web Development,54,94,3,BSc Computer Science,Pass
+257,Student_257,Physics,38,62,4,BSc Computer Science,Pass
+258,Student_258,AI,30,74,5,Electrical,Fail
+259,Student_259,Web Development,37,94,3,Computer Science,Pass
+260,Student_260,AI,84,75,3,Computer Science,Pass
+261,Student_261,AI,87,99,6,Computer Science,Pass
+262,Student_262,AI,95,81,3,Mechanical,Pass
+263,Student_263,AI,45,64,6,Mechanical,Pass
+264,Student_264,Cyber Security,32,93,6,Electronics,Fail
+265,Student_265,Python,12,90,6,Computer Science,Fail
+266,Student_266,Cloud Computing,100,78,1,Electrical,Pass
+267,Student_267,Cloud Computing,16,55,3,Electrical,Fail
+268,Student_268,Data Structures,53,61,2,Electronics,Pass
+269,Student_269,Web Development,69,73,5,Civil,Pass
+270,Student_270,Cloud Computing,21,66,4,Civil,Fail
+271,Student_271,Statistics,43,57,4,Information Technology,Pass
+272,Student_272,Web Development,96,64,6,BCA,Pass
+273,Student_273,Math,71,73,1,BCA,Pass
+274,Student_274,Java,33,84,1,BSc Computer Science,Fail
+275,Student_275,AI,86,97,6,Civil,Pass
+276,Student_276,Cyber Security,48,90,3,Information Technology,Pass
+277,Student_277,AI,29,80,1,Electrical,Fail
+278,Student_278,Cloud Computing,28,91,1,BSc Computer Science,Fail
+279,Student_279,Statistics,38,91,4,Information Technology,Pass
+280,Student_280,Physics,5,52,3,BSc Computer Science,Fail
+281,Student_281,DBMS,12,65,5,Electronics,Fail
+282,Student_282,AI,58,73,6,BCA,Pass
+283,Student_283,Cyber Security,95,96,2,BCA,Pass
+284,Student_284,Python,12,81,5,BCA,Fail
+285,Student_285,Networking,4,94,3,Mechanical,Fail
+286,Student_286,Cyber Security,56,65,3,Information Technology,Pass
+287,Student_287,Math,47,84,6,Electrical,Pass
+288,Student_288,Web Development,50,67,2,Information Technology,Pass
+289,Student_289,Cyber Security,58,55,6,Mechanical,Pass
+290,Student_290,Data Structures,81,88,1,Computer Science,Pass
+291,Student_291,Physics,42,65,2,Mechanical,Pass
+292,Student_292,Web Development,97,85,2,Mechanical,Pass
+293,Student_293,Python,29,71,2,Computer Science,Fail
+294,Student_294,Data Structures,18,58,5,Civil,Fail
+295,Student_295,Statistics,22,57,6,Computer Science,Fail
+296,Student_296,Math,1,72,2,Electrical,Fail
+297,Student_297,Cloud Computing,22,66,1,Electronics,Fail
+298,Student_298,Networking,53,83,1,Information Technology,Pass
+299,Student_299,Networking,57,99,3,Information Technology,Pass
+300,Student_300,Cloud Computing,64,64,5,Computer Science,Pass
+301,Student_301,Networking,100,92,5,Civil,Pass
+302,Student_302,Web Development,82,51,1,BSc Computer Science,Pass
+303,Student_303,Networking,51,77,6,Information Technology,Pass
+304,Student_304,Java,91,78,1,Information Technology,Pass
+305,Student_305,Python,77,59,1,Electronics,Pass
+306,Student_306,DBMS,79,90,5,Electrical,Pass
+307,Student_307,Operating Systems,76,83,3,BSc Computer Science,Pass
+308,Student_308,Web Development,77,77,1,Information Technology,Pass
+309,Student_309,DBMS,83,91,5,Mechanical,Pass
+310,Student_310,Web Development,57,64,4,Electrical,Pass
+311,Student_311,Java,58,75,4,Information Technology,Pass
+312,Student_312,Java,54,70,6,Civil,Pass
+313,Student_313,Physics,19,93,4,Information Technology,Fail
+314,Student_314,Cloud Computing,10,55,4,Information Technology,Fail
+315,Student_315,AI,94,73,2,Computer Science,Pass
+316,Student_316,DBMS,71,85,3,Information Technology,Pass
+317,Student_317,Python,45,92,4,Computer Science,Pass
+318,Student_318,AI,76,69,3,Information Technology,Pass
+319,Student_319,Chemistry,64,63,2,BSc Computer Science,Pass
+320,Student_320,Physics,13,72,5,Electrical,Fail
+321,Student_321,Data Structures,97,67,5,Mechanical,Pass
+322,Student_322,AI,54,85,5,Computer Science,Pass
+323,Student_323,Statistics,84,94,3,Computer Science,Pass
+324,Student_324,Java,34,94,3,Electrical,Fail
+325,Student_325,Physics,0,61,2,BCA,Fail
+326,Student_326,Physics,18,97,6,Computer Science,Fail
+327,Student_327,DBMS,95,83,2,BCA,Pass
+328,Student_328,Python,58,71,2,Electrical,Pass
+329,Student_329,Math,92,70,5,Information Technology,Pass
+330,Student_330,Cyber Security,19,60,5,Computer Science,Fail
+331,Student_331,Networking,10,67,4,BCA,Fail
+332,Student_332,Chemistry,77,78,4,Civil,Pass
+333,Student_333,DBMS,96,82,1,Electrical,Pass
+334,Student_334,Operating Systems,14,68,6,BSc Computer Science,Fail
+335,Student_335,DBMS,85,69,1,Mechanical,Pass
+336,Student_336,Python,76,53,1,Mechanical,Pass
+337,Student_337,Python,27,99,2,Civil,Fail
+338,Student_338,Cloud Computing,41,57,1,BSc Computer Science,Pass
+339,Student_339,Operating Systems,55,61,2,BCA,Pass
+340,Student_340,Physics,90,64,5,Electrical,Pass
+341,Student_341,Math,50,97,1,BCA,Pass
+342,Student_342,AI,58,54,3,BCA,Pass
+343,Student_343,Python,51,95,6,BCA,Pass
+344,Student_344,Statistics,14,75,1,Electrical,Fail
+345,Student_345,Physics,79,79,6,Electrical,Pass
+346,Student_346,AI,55,56,2,BCA,Pass
+347,Student_347,Web Development,51,83,1,BCA,Pass
+348,Student_348,Java,39,97,3,Mechanical,Pass
+349,Student_349,Operating Systems,99,60,1,Information Technology,Pass
+350,Student_350,Cloud Computing,65,62,3,Electrical,Pass
+351,Student_351,Statistics,82,59,2,Information Technology,Pass
+352,Student_352,Data Structures,32,62,2,Electronics,Fail
+353,Student_353,Data Structures,97,91,1,Electronics,Pass
+354,Student_354,Cyber Security,80,81,4,BSc Computer Science,Pass
+355,Student_355,Web Development,72,91,6,Electrical,Pass
+356,Student_356,Physics,80,70,2,BSc Computer Science,Pass
+357,Student_357,Data Structures,60,78,6,Civil,Pass
+358,Student_358,Operating Systems,35,87,1,Electrical,Pass
+359,Student_359,Math,9,69,4,BSc Computer Science,Fail
+360,Student_360,Cyber Security,7,73,3,Information Technology,Fail
+361,Student_361,Networking,11,89,5,BCA,Fail
+362,Student_362,Networking,74,85,6,Computer Science,Pass
+363,Student_363,AI,73,91,2,Electrical,Pass
+364,Student_364,Networking,60,82,2,Computer Science,Pass
+365,Student_365,Operating Systems,13,71,6,Information Technology,Fail
+366,Student_366,Cloud Computing,82,61,1,Mechanical,Pass
+367,Student_367,Java,56,78,5,Electronics,Pass
+368,Student_368,Data Structures,47,68,4,BCA,Pass
+369,Student_369,Data Structures,43,93,5,Computer Science,Pass
+370,Student_370,Java,80,91,3,Information Technology,Pass
+371,Student_371,Python,12,85,6,BCA,Fail
+372,Student_372,Java,32,96,6,Electronics,Fail
+373,Student_373,Java,10,87,6,Electronics,Fail
+374,Student_374,Statistics,39,91,6,BCA,Pass
+375,Student_375,Operating Systems,76,95,1,Civil,Pass
+376,Student_376,Cyber Security,48,91,3,Electronics,Pass
+377,Student_377,Cyber Security,89,97,6,Information Technology,Pass
+378,Student_378,Math,85,77,5,Electrical,Pass
+379,Student_379,Java,46,69,2,Mechanical,Pass
+380,Student_380,Statistics,98,81,2,Mechanical,Pass
+381,Student_381,Operating Systems,19,54,3,Information Technology,Fail
+382,Student_382,Cyber Security,98,84,6,Computer Science,Pass
+383,Student_383,AI,43,99,5,Electronics,Pass
+384,Student_384,Web Development,48,59,2,Electronics,Pass
+385,Student_385,Cloud Computing,88,99,5,Electronics,Pass
+386,Student_386,Cyber Security,56,52,4,Electrical,Pass
+387,Student_387,Data Structures,92,65,4,Civil,Pass
+388,Student_388,Operating Systems,95,100,4,Mechanical,Pass
+389,Student_389,Java,30,69,4,Mechanical,Fail
+390,Student_390,Data Structures,86,86,4,BSc Computer Science,Pass
+391,Student_391,Statistics,36,99,4,BCA,Pass
+392,Student_392,Math,25,88,2,Civil,Fail
+393,Student_393,Cloud Computing,82,80,3,Information Technology,Pass
+394,Student_394,Data Structures,66,57,3,Information Technology,Pass
+395,Student_395,Web Development,20,67,4,Electronics,Fail
+396,Student_396,Java,55,55,2,BSc Computer Science,Pass
+397,Student_397,Operating Systems,3,76,1,BCA,Fail
+398,Student_398,Java,47,65,4,Information Technology,Pass
+399,Student_399,Web Development,28,51,3,Information Technology,Fail
+400,Student_400,Statistics,91,91,3,Electronics,Pass
+401,Student_401,Data Structures,4,68,4,Electronics,Fail
+402,Student_402,Physics,90,80,4,Computer Science,Pass
+403,Student_403,Operating Systems,2,66,2,Electronics,Fail
+404,Student_404,Physics,93,88,5,BCA,Pass
+405,Student_405,Physics,99,68,2,Civil,Pass
+406,Student_406,Physics,6,65,4,BSc Computer Science,Fail
+407,Student_407,Cyber Security,14,81,5,Computer Science,Fail
+408,Student_408,Python,65,86,2,Electronics,Pass
+409,Student_409,Chemistry,54,50,5,Electrical,Pass
+410,Student_410,Operating Systems,73,76,2,Information Technology,Pass
+411,Student_411,DBMS,46,54,5,Computer Science,Pass
+412,Student_412,Java,60,52,6,BCA,Pass
+413,Student_413,Data Structures,32,97,1,Electrical,Fail
+414,Student_414,Data Structures,8,72,2,Information Technology,Fail
+415,Student_415,Math,74,97,3,Electronics,Pass
+416,Student_416,Web Development,45,84,3,Electronics,Pass
+417,Student_417,Cyber Security,99,93,4,BSc Computer Science,Pass
+418,Student_418,Math,23,58,1,BSc Computer Science,Fail
+419,Student_419,Math,37,62,1,Mechanical,Pass
+420,Student_420,Web Development,40,69,5,BCA,Pass
+421,Student_421,Data Structures,69,80,3,Computer Science,Pass
+422,Student_422,Web Development,82,62,3,Electrical,Pass
+423,Student_423,Python,99,53,6,Electrical,Pass
+424,Student_424,Cloud Computing,15,73,4,BCA,Fail
+425,Student_425,Networking,56,74,3,Electronics,Pass
+426,Student_426,Data Structures,88,81,3,Civil,Pass
+427,Student_427,DBMS,10,96,4,Information Technology,Fail
+428,Student_428,Java,77,61,5,Civil,Pass
+429,Student_429,Python,13,55,3,Civil,Fail
+430,Student_430,Statistics,57,88,6,BCA,Pass
+431,Student_431,Math,88,78,3,BSc Computer Science,Pass
+432,Student_432,Python,93,72,5,BCA,Pass
+433,Student_433,Cyber Security,81,100,1,Information Technology,Pass
+434,Student_434,Math,81,75,3,Electronics,Pass
+435,Student_435,Math,18,88,6,BSc Computer Science,Fail
+436,Student_436,Java,16,54,2,Electrical,Fail
+437,Student_437,Cyber Security,49,86,1,Electronics,Pass
+438,Student_438,Data Structures,57,73,3,BSc Computer Science,Pass
+439,Student_439,DBMS,9,86,2,Electrical,Fail
+440,Student_440,Physics,40,91,3,Mechanical,Pass
+441,Student_441,Operating Systems,3,97,2,BSc Computer Science,Fail
+442,Student_442,Data Structures,49,85,1,Civil,Pass
+443,Student_443,AI,33,95,4,Mechanical,Fail
+444,Student_444,Physics,36,94,4,Mechanical,Pass
+445,Student_445,Cloud Computing,17,54,4,Electronics,Fail
+446,Student_446,Cyber Security,56,55,6,Electrical,Pass
+447,Student_447,Python,44,95,1,Civil,Pass
+448,Student_448,Data Structures,20,95,6,Electronics,Fail
+449,Student_449,Chemistry,46,82,2,Information Technology,Pass
+450,Student_450,Java,17,65,4,Computer Science,Fail
+451,Student_451,Data Structures,70,86,3,BSc Computer Science,Pass
+452,Student_452,Physics,70,58,5,Information Technology,Pass
+453,Student_453,Operating Systems,39,75,6,BSc Computer Science,Pass
+454,Student_454,Statistics,52,99,4,Information Technology,Pass
+455,Student_455,Networking,40,91,1,BSc Computer Science,Pass
+456,Student_456,Web Development,87,83,3,Electronics,Pass
+457,Student_457,Data Structures,99,85,6,Electronics,Pass
+458,Student_458,Web Development,16,77,5,Computer Science,Fail
+459,Student_459,Statistics,15,83,2,Civil,Fail
+460,Student_460,Java,20,70,6,Mechanical,Fail
+461,Student_461,Chemistry,66,68,1,Civil,Pass
+462,Student_462,Cyber Security,81,85,3,Electronics,Pass
+463,Student_463,Operating Systems,38,89,5,Information Technology,Pass
+464,Student_464,Statistics,82,60,5,Electronics,Pass
+465,Student_465,Web Development,84,89,6,Electrical,Pass
+466,Student_466,Math,72,52,1,Information Technology,Pass
+467,Student_467,Cyber Security,82,99,5,Civil,Pass
+468,Student_468,AI,26,99,5,BCA,Fail
+469,Student_469,Cyber Security,81,51,4,Civil,Pass
+470,Student_470,Python,38,80,2,BCA,Pass
+471,Student_471,Statistics,58,54,6,Computer Science,Pass
+472,Student_472,Chemistry,56,76,4,BSc Computer Science,Pass
+473,Student_473,Web Development,43,88,2,Electrical,Pass
+474,Student_474,DBMS,91,70,6,Electrical,Pass
+475,Student_475,Java,16,98,3,Information Technology,Fail
+476,Student_476,Networking,30,79,1,Civil,Fail
+477,Student_477,Python,31,59,1,Computer Science,Fail
+478,Student_478,Web Development,49,89,4,Mechanical,Pass
+479,Student_479,Chemistry,20,70,5,Electrical,Fail
+480,Student_480,Networking,97,60,4,BSc Computer Science,Pass
+481,Student_481,DBMS,39,81,1,Information Technology,Pass
+482,Student_482,AI,64,79,2,Mechanical,Pass
+483,Student_483,Networking,45,53,1,Civil,Pass
+484,Student_484,Python,76,91,6,BSc Computer Science,Pass
+485,Student_485,Statistics,68,50,1,BCA,Pass
+486,Student_486,Java,33,96,3,BCA,Fail
+487,Student_487,Java,5,75,1,Mechanical,Fail
+488,Student_488,Operating Systems,70,68,1,BCA,Pass
+489,Student_489,Web Development,57,98,5,Civil,Pass
+490,Student_490,Statistics,79,93,5,Information Technology,Pass
+491,Student_491,Operating Systems,12,75,3,Electrical,Fail
+492,Student_492,AI,46,98,2,Mechanical,Pass
+493,Student_493,Math,65,75,5,Computer Science,Pass
+494,Student_494,Data Structures,4,58,6,Electrical,Fail
+495,Student_495,AI,60,83,4,Electronics,Pass
+496,Student_496,Statistics,65,58,3,Electrical,Pass
+497,Student_497,AI,50,89,6,Civil,Pass
+498,Student_498,Cloud Computing,43,82,5,BSc Computer Science,Pass
+499,Student_499,Java,72,69,4,Computer Science,Pass
+500,Student_500,AI,42,93,1,BCA,Pass
